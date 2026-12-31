@@ -1,0 +1,6 @@
+{
+  "name": "Babita & Gynu: Subway Run",
+  "description": "High-energy 3-lane railway chase game starring Babita and Gynu! Dodge express trains, collect golden coins, upgrade power-ups, and install directly on mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
